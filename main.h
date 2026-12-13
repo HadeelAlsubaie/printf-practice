@@ -11,5 +11,7 @@ int print_string(va_list args);
 int print_percent(va_list args);
 int print_int(va_list args);
 int print_unsigned_number(unsigned int n);
+int print_binary(va_list args);
+int print_binary_number(unsigned int n);
 
 #endif /* MAIN_H */
