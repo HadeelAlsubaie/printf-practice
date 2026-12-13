@@ -9,5 +9,7 @@ int _putchar(char c);
 int print_char(va_list args);
 int print_string(va_list args);
 int print_percent(va_list args);
+int print_int(va_list args);
+int print_unsigned_number(unsigned int n);
 
 #endif /* MAIN_H */
