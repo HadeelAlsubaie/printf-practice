@@ -19,6 +19,14 @@ int handle_specifier(char c, va_list args)
 		return (print_int(args));
 	if (c == 'b')
 		return (print_binary(args));
+	if (c == 'u')
+		return (print_unsigned(args));
+	if (c == 'o')
+		return (print_octal(args));
+	if (c == 'x')
+		return (print_hex(args));
+	if (c == 'X')
+		return (print_HEX(args));
 
 	_putchar('%');
 	_putchar(c);
